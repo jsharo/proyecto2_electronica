@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitor de Planta Inteligente</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Logo -->
+        <div class="logo-container">
+            <img src="logo.png" alt="Logo Planta Inteligente" class="logo">
+            <!-- Si no tienes logo, puedes usar texto -->
+            <!-- <div class="logo-text">🌱 Planta Inteligente</div> -->
+        </div>
+
+        <!-- Header -->
+        <header class="header">
+            <h1>Monitor de Planta</h1>
+            <div class="time" id="current-time">3:45PM</div>
+        </header>
+
+        <!-- Grid de Sensores -->
+        <div class="sensors-grid">
+            <!-- Sensor Temperatura/Humedad -->
+            <div class="sensor-card temp-humidity">
+                <div class="sensor-header">
+                    <div class="sensor-icon">🌡️</div>
+                    <h2>Temperatura & Humedad</h2>
+                </div>
+                <div class="sensor-readings">
+                    <div class="reading">
+                        <span class="label">Temperatura:</span>
+                    </div>
+                    <div class="reading">
+                        <span class="label">Humedad:</span>
+                    </div>
+                </div>
+                <div class="sensor-status">
+                    <span class="status" id="temp-hum-status">Condiciones óptimas</span>
+                </div>
+            </div>
+
+            <!-- Sensor Infrarrojo (Presencia) -->
+            <div class="sensor-card infrared">
+                <div class="sensor-header">
+                    <div class="sensor-icon">📡</div>
+                    <h2>Sensor de Movimiento</h2>
+                </div>
+                <div class="movement-log">
+                    <h3>Movimientos detectados:</h3>
+                    <div class="movement-list" id="movement-list">
+                        <!-- Los movimientos se agregarán dinámicamente -->
+                    </div>
+                </div>
+                <div class="sensor-status">
+                    <span class="status" id="movement-status">Sin movimiento activo</span>
+                </div>
+            </div>
+
+            <!-- Sensor Ultrasónico (Altura) -->
+            <div class="sensor-card ultrasonic">
+                <div class="sensor-header">
+                    <div class="sensor-icon">📏</div>
+                    <h2>Altura de la Planta</h2>
+                </div>
+                <div class="plant-growth">
+                    <div class="height-reading">
+                        <span class="value" id="height-value">15.2</span>
+                        <span class="unit">cm</span>
+                    </div>
+                    <div class="growth-info">
+
+                    </div>
+                </div>
+                <div class="sensor-status">
+                    <span class="status" id="height-status">Crecimiento saludable</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="last-update">
+                Última actualización: <span id="last-update">--</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
